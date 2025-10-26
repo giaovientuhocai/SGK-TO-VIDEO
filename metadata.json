@@ -1,0 +1,5 @@
+{
+  "name": "API PROMPT ẢNH SGK THÀNH VIDEO",
+  "description": "Một ứng dụng giúp tạo prompt video chi tiết từ hình ảnh sách giáo khoa bằng cách thêm nhân vật, lời thoại và mô tả cảnh cho các mô hình tạo video AI như Veo và Sora.",
+  "requestFramePermissions": []
+}
